@@ -24,7 +24,7 @@ const year = new Date().getFullYear()
       </h1>
 
       <p class="mt-4 max-w-md text-lg text-muted-foreground">
-        A private link shortener. Short links on this domain are created by our team only.
+        A private link shortener. The creation of the links is limited to certain users..
       </p>
 
       <p class="mt-2 max-w-md text-sm text-muted-foreground">
